@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+
+    <style>
+        body {
+            background-color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .box {
+            background-color:bisque;
+            padding: 20px;
+            width: 250px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input[type="text"] {
+            width: 80%;
+            padding: 5px;
+            margin: 5px;
+        }
+
+        input[type="button"] {
+            margin: 5px;
+            padding: 8px 12px;
+            background-color:greenyellow;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="button"]:hover {
+            background-color:green;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h3>Simple Calculator</h3>
+
+    NUM 1:<br>
+    <input type="text" id="num1"><br>
+
+    NUM 2:<br>
+    <input type="text" id="num2"><br>
+
+    <input type="button" value="ADD" onclick="sum()">
+    <input type="button" value="SUB" onclick="sub()"><br>
+    <input type="button" value="MULT" onclick="mul()">
+    <input type="button" value="DIV" onclick="divi()"><br><br>
+
+    RESULT:<br>
+    <input type="text" id="res" readonly>
+</div>
+
+<script>
+    function sum() {
+        var a = parseFloat(document.getElementById("num1").value);
+        var b = parseFloat(document.getElementById("num2").value);
+        document.getElementById("res").value = a + b;
+    }
+
+    function sub() {
+        var a = parseFloat(document.getElementById("num1").value);
+        var b = parseFloat(document.getElementById("num2").value);
+        document.getElementById("res").value = a - b;
+    }
+
+    function mul() {
+        var a = parseFloat(document.getElementById("num1").value);
+        var b = parseFloat(document.getElementById("num2").value);
+        document.getElementById("res").value = a * b;
+    }
+
+    function divi() {
+        var a = parseFloat(document.getElementById("num1").value);
+        var b = parseFloat(document.getElementById("num2").value);
+        document.getElementById("res").value = a / b;
+    }
+</script>
+
+</body>
+</html>
